@@ -1,4 +1,4 @@
-The aim of this page is to execute a particular benchmark run. You must use ZKL to use this tool. This benchmark will take 40 to 90 minutes to complete during which you should not use your computer for other things as that would cause uneven load.
+The aim of this page is to execute a particular benchmark run. You must use ZKL to use this tool. This benchmark will take one to two hours to complete during which you should not use your computer for other things as that would cause uneven load.
 
 Download this repository https://github.com/ZeroK-RTS/Benchmarks to ..\Documents\My Games\Spring\Benchmarks. To do this:
  * Click "Download ZIP" (near the bottom right of the page).
@@ -14,13 +14,13 @@ Now we will setup the benchmarks to run. Here is what to do:
  * Select "12cai_no_plop" from the "Start script" dropdown list.
  * Select "ZKL_default" from the "Config" dropdown list.
  * Enter "98.0.1-165-g2523f62" into the "Engine" text box.
- * Click "Add test case" 4 times.
+ * Click "Add test case" 5 times.
  * Enter "91.0" into the "Engine" text box.
- * Click "Add test case" 4 times.
+ * Click "Add test case" 5 times.
  * Enter "98.0.1-165-g2523f62" into the "Engine" text box.
- * Click "Add test case" 4 times.
+ * Click "Add test case" 5 times.
  * Enter "91.0" into the "Engine" text box.
- * Click "Add test case" 4 times.
+ * Click "Add test case" 5 times.
 
 There should now be 16 lines in the "Test cases to compare" box. Click "Start" to begin the benchmarks.
 
