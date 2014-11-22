@@ -24,8 +24,11 @@ Now we will setup the benchmarks to run. Here is what to do:
 
 There should now be 20 lines in the "Test cases to compare" box. Click "Start" to begin the benchmarks.
 
-After an hour or so the benchmarks should be complete. When they are complete click "Open datasheet" to view the results. Copy your results to the central benchmarking spreadsheet found here:
-
-https://docs.google.com/spreadsheets/d/11ocRyWsP_w1_FTrfIzKhQYtzUBzfd5nX0rANDh1yfn4/edit?pli=1#gid=624811569
-
-To do so make a new page and copy your results in. Below your results write some comments on your computer hardware and leave your player name.
+After an hour or so the benchmarks should be complete. When they are complete click "Open datasheet" to view the results. Enter your results to the central benchmarking spreadsheet and add some information about your computer. To do this:
+ * Click this link https://docs.google.com/spreadsheets/d/1q3bjAo5wqWEmQymh0nbXKCzyNe8YJ7b3I2_NZp5jka0/edit?pli=1#gid=0
+ * Click the + in the bottom left to add a sheet.
+ * Right click on the new sheet and rename it to something relevant (probably your player name).
+ * Copy the results from the "Open datasheet" spreadsheet into the google docs sheet that you just created.
+ * Enter some useful information below your data. This should include processor, graphics, RAM and operating system.
+ * Add an account link in case you have interesting results and need to be contacted.
+The GoogleFrog sheet is an example of this.
