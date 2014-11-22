@@ -28,11 +28,11 @@ Leave your computer alone for an hour or two while you wait for the benchmarks t
 
 "Test batch run complete, please open the graph and datasheet by pressing buttons on the left."
 
-Click "OK" and then click "Open datasheet" to view the results. Submit your results to the central benchmarking spreadsheet and add some information about your computer. To do this:
+Click "OK" and then click "Open datasheet" to view the results. Now submit your results to the central benchmarking spreadsheet and add some information about your computer. To do this:
  * Click this link https://docs.google.com/spreadsheets/d/1q3bjAo5wqWEmQymh0nbXKCzyNe8YJ7b3I2_NZp5jka0/edit?pli=1#gid=0
  * Click the + in the bottom left to add a sheet.
  * Right click on the new sheet and rename it to something relevant (probably your player name).
  * Copy the results from the "Open datasheet" spreadsheet into the google docs sheet that you just created.
  * Enter some useful information below your data. This should include processor, graphics, RAM and operating system.
  * Add an account link in case you have interesting results and need to be contacted.
-The GoogleFrog sheet is an example of this.
+The GoogleFrog sheet shows an example of a well formatted benchmark run. Post in the thread if you have issues.
