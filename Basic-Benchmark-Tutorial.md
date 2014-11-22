@@ -22,7 +22,7 @@ Now we will setup the benchmarks to run. Here is what to do:
  * Enter "91.0" into the "Engine" text box.
  * Click "Add test case" 5 times.
 
-There should now be 16 lines in the "Test cases to compare" box. Click "Start" to begin the benchmarks.
+There should now be 20 lines in the "Test cases to compare" box. Click "Start" to begin the benchmarks.
 
 After an hour or so the benchmarks should be complete. When they are complete click "Open datasheet" to view the results. Copy your results to the central benchmarking spreadsheet found here:
 
