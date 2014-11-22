@@ -35,4 +35,5 @@ Click "OK" and then click "Open datasheet" to view the results. Now submit your 
  * Copy the results from the "Open datasheet" spreadsheet into the google docs sheet that you just created.
  * Enter some useful information below your data. This should include processor, graphics, RAM and operating system.
  * Add an account link in case you have interesting results and need to be contacted.
+
 The GoogleFrog sheet shows an example of a well formatted benchmark run. Post in the thread if you have issues.
