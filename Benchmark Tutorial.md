@@ -1,4 +1,4 @@
-The aim of this page is to execute a particular benchmark run. You must use ZKL to use this tool. This benchmark will take one to two hours to complete during which you should not use your computer for other things as that would cause uneven load.
+The aim of this page is to execute a particular benchmark run. You must use ZKL to use this tool. This benchmark will take 1 to 2 hours to complete. You should not touch your computer during this time because any other use could cause uneven load during the benchmark. 
 
 Download this repository https://github.com/ZeroK-RTS/Benchmarks to ..\Documents\My Games\Spring\Benchmarks. To do this:
  * Click "Download ZIP" (near the bottom right of the page).
