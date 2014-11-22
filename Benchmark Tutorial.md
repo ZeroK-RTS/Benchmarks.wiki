@@ -24,7 +24,11 @@ Now we will setup the benchmarks to run. Here is what to do:
 
 There should now be 20 lines in the "Test cases to compare" box. Click "Start" to begin the benchmarks.
 
-After an hour or so the benchmarks should be complete. When they are complete click "Open datasheet" to view the results. Enter your results to the central benchmarking spreadsheet and add some information about your computer. To do this:
+Leave your computer alone for an hour or two while you wait for the benchmarks to complete. When they complete a notification will appear with the text:
+
+"Test batch run complete, please open the graph and datasheet by pressing buttons on the left."
+
+Click "OK" and then click "Open datasheet" to view the results. Submit your results to the central benchmarking spreadsheet and add some information about your computer. To do this:
  * Click this link https://docs.google.com/spreadsheets/d/1q3bjAo5wqWEmQymh0nbXKCzyNe8YJ7b3I2_NZp5jka0/edit?pli=1#gid=0
  * Click the + in the bottom left to add a sheet.
  * Right click on the new sheet and rename it to something relevant (probably your player name).
