@@ -4,6 +4,7 @@ Download this repository https://github.com/ZeroK-RTS/Benchmarks to ..\Documents
  * Click "Download ZIP" (near the bottom right of the page).
  * Unzip the downloaded file to ..\Documents\My Games\Spring.
  * Rename the folder in "Benchmarks-master" to "Benchmarks" (found in ..\Documents\My Games\Spring).
+
 If you have already downloaded this repository delete your old version and download it again.
 
 Your folder tree should now contain the path ..\Documents\My Games\Spring\Benchmarks\Configs. (If you have Git then you can checkout the repository and it is assumed that you are advanced enough to figure out how to get the correct path.)
