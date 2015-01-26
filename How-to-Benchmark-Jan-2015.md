@@ -41,4 +41,4 @@ Click "OK" and then click "Open datasheet" to view the results. Now submit your 
  * Enter some useful information below your data. This should include processor, graphics, RAM and operating system.
  * Add an account link in case you have interesting results and need to be contacted.
 
-Post in the thread if you have issues.
+Post in the thread if you have issues. Spring may hang during "Loading Skirmish AIs" on the first run of an engine, if this happens force Spring to close and the benchmark will continue without that entry.
