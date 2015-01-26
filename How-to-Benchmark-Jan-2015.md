@@ -16,19 +16,19 @@ Now we will setup the benchmarks to run. Here is what to do:
  * Select "12cai_no_plop" from the "Start script" dropdown list.
  * Select "ZKL_default" from the "Config" dropdown list.
  * Enter "98.0.1-353-gcae510f" into the "Engine" text box.
- * Click "Add test case" 3 times.
+ * Click "Add test case" 4 times.
  * Enter "91.0" into the "Engine" text box.
- * Click "Add test case" 3 times.
+ * Click "Add test case" 4 times.
  * Enter "98.0.1-360-g0fc313a" into the "Engine" text box.
- * Click "Add test case" 3 times.
+ * Click "Add test case" 4 times.
  * Enter "98.0.1-353-gcae510f" into the "Engine" text box.
- * Click "Add test case" 3 times.
+ * Click "Add test case" 4 times.
  * Enter "91.0" into the "Engine" text box.
- * Click "Add test case" 3 times.
+ * Click "Add test case" 4 times.
  * Enter "98.0.1-360-g0fc313a" into the "Engine" text box.
- * Click "Add test case" 3 times.
+ * Click "Add test case" 4 times.
 
-There should now be 18 lines in the "Test cases to compare" box. Click "Start" to begin the benchmarks.
+There should now be 24 lines in the "Test cases to compare" box. Click "Start" to begin the benchmarks.
 
 Leave your computer alone for an hour or two while you wait for the benchmarks to complete. When they complete a notification will appear with the text:
 
