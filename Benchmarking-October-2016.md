@@ -9,7 +9,7 @@ If you have already downloaded this repository delete your old version and downl
 
 Your folder tree should now contain the path ..\Documents\My Games\Spring\Benchmarks\Configs. (If you have Git then you can just clone the repository. We'll assume you're advanced enough to figure out how to get the correct path.)
 
-Open ZKL, click the Settings tab and then click the Benchmarker button. This window allows you to run the benchmarks. If the "Tests (mutators) to use" box is empty you've messed up.
+Open ZKL, click Settings (the gear in the top right), scroll down the large grey area and click the Benchmark button. This window allows you to run the benchmarks. If the "Tests (mutators) to use" box is empty you've messed up.
 
 Now we will setup the benchmarks to run. Here is what to do:
  * In the "Tests (mutators) to use" box tick "caiFight_2016_10.sdd".
