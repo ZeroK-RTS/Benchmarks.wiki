@@ -7,7 +7,7 @@ Download this repository https://github.com/ZeroK-RTS/Benchmarks to ..\Documents
 
 If you have already downloaded this repository delete your old version and download it again.
 
-Your folder tree should now contain the path ..\Documents\My Games\Spring\Benchmarks\Configs. (If you have Git then you can checkout the repository and it is assumed that you are advanced enough to figure out how to get the correct path.)
+Your folder tree should now contain the path ..\Documents\My Games\Spring\Benchmarks\Configs. (If you have Git then you can just clone the repository. We'll assume you're advanced enough to figure out how to get the correct path.)
 
 Open ZKL, click the Settings tab and then click the Benchmarker button. This window allows you to run the benchmarks. If the "Tests (mutators) to use" box is empty you've messed up.
 
