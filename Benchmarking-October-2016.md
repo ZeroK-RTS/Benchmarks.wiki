@@ -34,7 +34,7 @@ Leave your computer alone for an hour or two while you wait for the benchmarks t
 
 "Test batch run complete, please open the graph and datasheet by pressing buttons on the left."
 
-Click "OK" and then click "Open datasheet" to view the results. Now submit your results to the central benchmarking spreadsheet and add some information about your computer. To do this:
+Click "OK" and then click "Open datasheet" to view the results. If "Open datasheet" does not work then find the most recent cvs in ..\Documents\My Games\Spring. Now submit your results to the central benchmarking spreadsheet and add some information about your computer. To do this:
  * Click this link https://docs.google.com/spreadsheets/d/1L_RadeoBEUqd45QkNE8qrY9itqJQtq4x0nXKOeK3NII/edit#gid=1185519992
  * Click the + in the bottom left to add a sheet.
  * Right click on the new sheet and rename it to something relevant (probably your player name).
